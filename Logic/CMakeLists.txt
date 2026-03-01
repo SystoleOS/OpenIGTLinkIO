@@ -42,6 +42,7 @@ set(${PROJECT_NAME}_HDRS
   igtlioCircularSectionBuffer.h
   igtlioConnector.h
   igtlioSession.h
+  igtlioLogic.h
   igtlioCommand.h
   )
 
